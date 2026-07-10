@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#6E1327">
+<title>Grupo VIP • Saritta Calçados</title>
+<meta name="description" content="Faça parte do Grupo VIP da Saritta Calçados e receba novas coleções, modelos exclusivos e conteúdos para lojistas em primeira mão no seu WhatsApp.">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Grupo VIP • Saritta Calçados">
+<meta property="og:description" content="Novas coleções, modelos exclusivos e conteúdos para lojistas — em primeira mão.">
+<meta property="og:type" content="website">
+
+<!-- ===================== META PIXEL =====================
+     Cole o ID do Pixel da Saritta nos 2 lugares marcados com SEU_PIXEL_ID.
+     PageView dispara ao abrir a página; CompleteRegistration
+     (Concluir inscrição) dispara no clique do botão (ver <script> no fim).
+     ===================================================== -->
+<script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', 'SEU_PIXEL_ID');
+  fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=SEU_PIXEL_ID&ev=PageView&noscript=1"/></noscript>
+<!-- =================== /META PIXEL ==================== -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --wine:#6E1327;
+    --wine-dark:#560E1E;
+    --cream:#F6F1EA;
+    --ink:#1b1717;
+    --muted:#8a7d78;
+    --line:#e6dccf;
+    --tint:#f3e7ea;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:"Jost",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.5;
+    min-height:100dvh;
+    display:flex;flex-direction:column;
+    overflow-x:hidden;
+  }
+
+  .topbar{
+    background:var(--wine);color:#fff;text-align:center;
+    font-size:11px;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;
+    padding:9px 14px;
+  }
+
+  .wrap{
+    flex:1;width:100%;max-width:480px;margin:0 auto;
+    padding:30px 24px 34px;
+    display:flex;flex-direction:column;align-items:center;text-align:center;
+  }
+
+  /* logo wordmark Saritta (recriada em CSS, sem imagem) */
+  .logo{display:flex;flex-direction:column;align-items:center;animation:fade .6s both}
+  .logo .s1{font-weight:300;font-size:31px;letter-spacing:.17em;line-height:1;padding-left:.17em}
+  .logo .s2{font-weight:300;font-size:11px;letter-spacing:.44em;padding-left:.44em;margin-top:4px;color:#3a3230}
+
+  .pill{
+    margin-top:26px;display:inline-flex;align-items:center;gap:8px;
+    background:var(--tint);color:var(--wine);
+    font-size:11.5px;font-weight:500;letter-spacing:1.6px;text-transform:uppercase;
+    padding:7px 15px;border-radius:999px;
+    animation:fade .6s both .05s;
+  }
+  .pill .dot{width:7px;height:7px;border-radius:50%;background:var(--wine);animation:blink 1.4s infinite}
+
+  h1{
+    margin-top:18px;font-size:30px;line-height:1.18;font-weight:300;letter-spacing:-.2px;
+    animation:fade .6s both .1s;
+  }
+  h1 span{color:var(--wine);font-weight:600}
+
+  .sub{
+    margin-top:14px;font-size:16px;color:#5f5652;max-width:350px;font-weight:400;
+    animation:fade .6s both .18s;
+  }
+  .sub b{color:var(--wine);font-weight:600}
+
+  /* benefícios — linhas com ícone em círculo (estilo do criativo) */
+  .benefits{
+    margin-top:26px;width:100%;
+    animation:fade .6s both .26s;
+  }
+  .b{
+    display:flex;align-items:center;gap:16px;text-align:left;
+    padding:16px 2px;border-bottom:1px solid var(--line);
+  }
+  .b:first-child{border-top:1px solid var(--line)}
+  .b .ic{
+    flex:none;width:46px;height:46px;border-radius:50%;
+    border:1.5px solid var(--wine);color:var(--wine);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .b .ic svg{width:23px;height:23px}
+  .b .txt strong{display:block;font-size:16px;font-weight:500;color:var(--ink);line-height:1.25}
+  .b .txt small{display:block;font-size:13px;font-weight:400;color:var(--muted);margin-top:2px}
+
+  .cta{
+    margin-top:28px;width:100%;
+    display:flex;align-items:center;justify-content:center;gap:11px;
+    background:var(--wine);color:#fff;
+    font-size:16px;font-weight:500;letter-spacing:1px;text-transform:uppercase;
+    padding:19px 20px;border-radius:14px;text-decoration:none;
+    box-shadow:0 12px 30px rgba(110,19,39,.30);
+    animation:fade .6s both .34s, pulse 2.8s ease-in-out 1.6s infinite;
+  }
+  .cta:active{transform:scale(.98)}
+  .cta svg{flex:none}
+
+  .reassure{
+    margin-top:15px;font-size:12.5px;color:var(--muted);letter-spacing:.2px;
+    display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;
+    animation:fade .6s both .4s;
+  }
+  .reassure b{color:var(--ink);font-weight:500}
+
+  .strip{
+    margin-top:22px;font-size:11.5px;color:var(--muted);letter-spacing:.4px;
+    border-top:1px solid var(--line);padding-top:16px;width:100%;
+    animation:fade .6s both .46s;
+  }
+  .strip .sep{color:var(--wine);margin:0 8px;font-weight:600}
+
+  footer{
+    text-align:center;padding:22px 18px;border-top:1px solid var(--line);
+  }
+  footer .fs1{font-weight:300;font-size:15px;letter-spacing:.2em;padding-left:.2em;color:#3a3230}
+  footer .fs2{font-weight:300;font-size:8px;letter-spacing:.4em;padding-left:.4em;color:var(--muted);display:block;margin-top:3px}
+  footer .cp{display:block;margin-top:9px;font-size:10.5px;color:#b3a99f}
+
+  @keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+  @keyframes pulse{0%,100%{box-shadow:0 12px 30px rgba(110,19,39,.30)}50%{box-shadow:0 12px 42px rgba(110,19,39,.5)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  @media (min-width:420px){h1{font-size:33px}}
+</style>
+</head>
+<body>
+
+  <div class="topbar">Exclusivo para lojistas</div>
+
+  <main class="wrap">
+
+    <div class="logo" aria-label="Saritta Calçados">
+      <span class="s1">SARITTA</span>
+      <span class="s2">CALÇADOS</span>
+    </div>
+
+    <div class="pill"><span class="dot"></span> Grupo VIP no WhatsApp</div>
+
+    <h1>Faça parte do <span>Grupo VIP</span> da Saritta</h1>
+
+    <p class="sub">Receba em <b>primeira mão</b> as novidades do atacado, direto no seu WhatsApp.</p>
+
+    <div class="benefits">
+      <div class="b">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18"/><path d="M8 2.5v4M16 2.5v4"/>
+          </svg>
+        </span>
+        <span class="txt"><strong>Novas coleções</strong><small>Os lançamentos antes de todo mundo</small></span>
+      </div>
+      <div class="b">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 3 14.9 8.9 21.4 9.8 16.7 14.3 17.8 20.8 12 17.7 6.2 20.8 7.3 14.3 2.6 9.8 9.1 8.9"/>
+          </svg>
+        </span>
+        <span class="txt"><strong>Modelos exclusivos</strong><small>Peças que você não encontra em outro lugar</small></span>
+      </div>
+      <div class="b">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 3.5h12l4 6-10 11.5L2 9.5z"/><path d="M2 9.5h20"/><path d="M9 3.5 7 9.5l5 11.5 5-11.5-2-6"/>
+          </svg>
+        </span>
+        <span class="txt"><strong>Conteúdos exclusivos para lojistas</strong><small>Condições e materiais só pra sua loja</small></span>
+      </div>
+    </div>
+
+    <a class="cta" id="entrar"
+       href="https://chat.whatsapp.com/I8u3BLPnA9N8bxvHGqoU4c"
+       target="_blank" rel="noopener">
+      <svg width="23" height="23" viewBox="0 0 24 24" fill="#fff" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.25 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43l-.48-.01c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/>
+      </svg>
+      Quero entrar no grupo VIP
+    </a>
+
+    <p class="reassure">✓ <b>Gratuito</b> · Exclusivo para lojistas · Sem spam</p>
+
+    <div class="strip">
+      Atacado para lojistas <span class="sep">·</span> Novidades toda temporada <span class="sep">·</span> Atendimento exclusivo
+    </div>
+
+  </main>
+
+  <footer>
+    <span class="fs1">SARITTA</span>
+    <span class="fs2">CALÇADOS</span>
+    <span class="cp">© 2026 Saritta Calçados · Todos os direitos reservados</span>
+  </footer>
+
+  <script>
+    // No clique do botão dispara "Concluir inscrição" (CompleteRegistration)
+    // pro Meta Pixel e segue pro grupo do WhatsApp.
+    document.getElementById('entrar').addEventListener('click', function(){
+      try { if (window.fbq) fbq('track', 'CompleteRegistration'); } catch(e){}
+    });
+  </script>
+
+</body>
+</html>
